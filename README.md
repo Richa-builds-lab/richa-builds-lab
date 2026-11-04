@@ -10,7 +10,7 @@
 
 > *Curiosity drives the questions; patience and persistence shape the answers.*
 
-Know me More -> Resume.md
+For my education, technical experience, research publication, skills, and selected achievements, see my link[./Resume.md]
 
 <!--
 **Richa-builds-lab/richa-builds-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
