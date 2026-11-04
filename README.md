@@ -10,6 +10,8 @@
 
 > *Curiosity drives the questions; patience and persistence shape the answers.*
 
+Know me More -> Resume.md
+
 <!--
 **Richa-builds-lab/richa-builds-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
