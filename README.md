@@ -21,10 +21,7 @@ For my education, technical experience, research publication, skills, and select
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Richa-builds-lab&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" alt="Richa's GitHub Stats" />
-<p align="center">
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Richa-builds-lab&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</p>
 </p>
 
 ## 💻 Most Used Languages
@@ -49,13 +46,6 @@ For my education, technical experience, research publication, skills, and select
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Richa-builds-lab&theme=flat&no-frame=true&column=6" alt="GitHub Trophies" />
-</p>
-
----
 
 <p align="center">
   <i>Building, experimenting, learning, and getting a little better every day.</i>
