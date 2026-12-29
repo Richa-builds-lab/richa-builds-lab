@@ -22,13 +22,15 @@ For my education, technical experience, research publication, skills, and select
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Richa-builds-lab&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" alt="Richa's GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Richa-builds-lab&amp;theme=transparent&amp;hide_border=true" alt="GitHub Contribution Streak" />
+<p align="center">
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Richa-builds-lab&theme=transparent&hide_border=true" alt="GitHub Streak" />
+</p>
 </p>
 
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Richa-builds-lab&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;langs_count=8" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Richa-builds-lab&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
 ## 📈 Contribution Activity
@@ -50,7 +52,7 @@ For my education, technical experience, research publication, skills, and select
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Richa-builds-lab&amp;theme=flat&amp;no-frame=true&amp;column=6" alt="GitHub Profile Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Richa-builds-lab&theme=flat&no-frame=true&column=6" alt="GitHub Trophies" />
 </p>
 
 ---
